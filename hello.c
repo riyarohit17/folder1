@@ -3,5 +3,5 @@ void main()
 {
     printf("Hello,world");
     printf("good afternoon");
-    printf("..."),
+    printf("...");
 }
